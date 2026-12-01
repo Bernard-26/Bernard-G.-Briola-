@@ -45,7 +45,7 @@
   // typewriter line (things I have actually built)
   var t=document.getElementById("typed");
   if(t){
-    var lines=["online stores.","admin dashboards.","ordering systems.","back-end APIs.","rider dispatch maps."],li=0,ci=0,del=false;
+    var lines=["online stores.","admin dashboards.","ordering systems.","back-end APIs.","rider dispatch maps.","student record systems."],li=0,ci=0,del=false;
     if(calm){t.textContent=lines[0]}else{
       var tick=function(){
         var cur=lines[li],wait;

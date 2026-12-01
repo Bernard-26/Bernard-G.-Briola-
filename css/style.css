@@ -43,6 +43,7 @@ section>h2{font-size:clamp(28px,3.4vw,38px);letter-spacing:-.02em;margin-bottom:
 .shot::after{content:"";position:absolute;left:12px;top:9px;width:8px;height:8px;border-radius:50%;background:var(--line);box-shadow:14px 0 0 var(--line),28px 0 0 var(--line)}
 .shot b{font:800 clamp(26px,3.4vw,40px) "Schibsted Grotesk",sans-serif;letter-spacing:-.03em;color:var(--accent);margin-top:18px}
 .shot img{position:absolute;inset:26px 0 0 0;width:100%;height:calc(100% - 26px);object-fit:cover;object-position:top;background:var(--card)}
+.shot.logo img{object-fit:contain;object-position:center;padding:18px;box-sizing:border-box}
 .proj h3{font-size:30px;letter-spacing:-.02em}
 .proj p{margin:10px 0 16px;color:var(--mute)}
 .proj .live{font-weight:600}
